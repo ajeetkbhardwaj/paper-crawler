@@ -1,0 +1,43 @@
+key: federated
+title: Federated Learning
+about: "Training models across many clients without sharing raw data: optimization, heterogeneity, privacy, robustness and systems."
+repo: mtuann/federated-learning-updated-papers
+color: "#0F9F8F"
+taxonomy_version: "2026-11"
+
+discovery:
+  openalex:
+    topics: []
+    search:
+      - "federated learning"
+      - "federated optimization"
+      - "FedAvg"
+      - "cross-device federated"
+      - "personalized federated learning"
+      - "secure aggregation federated"
+  arxiv:
+    categories: [cs.LG, cs.DC, cs.CR]
+    queries:
+      - 'abs:"federated learning"'
+      - 'abs:"federated optimization"'
+
+keywords:
+  include:
+    - "federated learning"
+    - "federated optimization"
+    - "cross-device"
+    - "cross-silo"
+    - "FedAvg"
+    - "secure aggregation"
+    - "personalized federated"
+  exclude:
+    - "federated database"
+    - "federated query"
+    - "federated identity"
+
+venue_priors:
+  strong: ["IEEE TMC", "IEEE IoT Journal", "IEEE TNNLS", "IEEE TPDS", MLSys]
+  medium: [NeurIPS, ICML, ICLR, INFOCOM, ICDCS]
+
+classifier:
+  accept_threshold: 0.60

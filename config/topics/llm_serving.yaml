@@ -1,0 +1,46 @@
+key: llm_serving
+title: LLM Serving
+about: "Systems for serving large language models: request scheduling and SLOs, KV-cache and in-context caching, speculative decoding, disaggregated prefill/decode, and RAG / compound-AI serving."
+repo: mtuann/llm-serving-papers
+color: "#7C3AED"
+taxonomy_version: "2026-11"
+
+discovery:
+  openalex:
+    topics: []
+    search:
+      - "LLM serving"
+      - "KV cache"
+      - "paged attention"
+      - "continuous batching"
+      - "speculative decoding"
+      - "disaggregated prefill decode"
+      - "inference serving system"
+  arxiv:
+    categories: [cs.LG, cs.DC, cs.CL]
+    queries:
+      - 'abs:"LLM serving"'
+      - 'abs:"KV cache"'
+
+keywords:
+  include:
+    - "LLM serving"
+    - "inference serving"
+    - "KV cache"
+    - "paged attention"
+    - "continuous batching"
+    - "request scheduling"
+    - "speculative decoding"
+    - "disaggregated prefill"
+    - "prefill/decode"
+    - "prefix caching"
+    - "inference engine"
+  exclude:
+    - "training only"
+
+venue_priors:
+  strong: [MLSys, OSDI, NSDI, SOSP, ATC, EuroSys, ASPLOS]
+  medium: [ISCA, MICRO, HPCA]
+
+classifier:
+  accept_threshold: 0.60

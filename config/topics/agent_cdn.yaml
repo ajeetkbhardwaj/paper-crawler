@@ -1,0 +1,44 @@
+key: agent_cdn
+title: Agent CDN
+about: "Content-delivery and network infrastructure for LLMs and AI agents: KV-cache and knowledge delivery networks, edge, in-network and semantic caching, web caches for agent and crawler traffic, and the agentic web."
+repo: mtuann/agent-cdn-papers
+color: "#0891B2"
+taxonomy_version: "2026-11"
+
+discovery:
+  openalex:
+    topics: []
+    search:
+      - "semantic caching LLM"
+      - "KV cache network"
+      - "knowledge delivery network"
+      - "Internet of Agents"
+      - "agentic web"
+      - "AI crawler"
+  arxiv:
+    categories: [cs.NI, cs.DC, cs.LG]
+    queries:
+      - 'abs:"semantic cache"'
+      - 'abs:"Internet of Agents"'
+
+keywords:
+  include:
+    - "semantic cache"
+    - "semantic caching"
+    - "KV cache network"
+    - "knowledge delivery"
+    - "edge caching"
+    - "Internet of Agents"
+    - "agentic web"
+    - "AI crawler"
+    - "content delivery"
+    - "LLM CDN"
+  exclude:
+    - "generic edge computing"
+
+venue_priors:
+  strong: [SIGCOMM, NSDI, MobiCom, INFOCOM, HotNets, CoNEXT]
+  medium: [EuroSys, WWW, ATC]
+
+classifier:
+  accept_threshold: 0.60

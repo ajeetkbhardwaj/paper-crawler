@@ -1,0 +1,5 @@
+# Records the crawler must always drop at emit time (see plan/11 §7)
+
+dois: []
+urls: []
+titles: []

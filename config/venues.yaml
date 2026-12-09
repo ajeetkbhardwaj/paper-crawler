@@ -1,0 +1,16 @@
+# Venue alias map and family normalization (see plan/05 §3.4)
+
+aliases:
+  "Advances in Neural Information Processing Systems": "NeurIPS"
+  "Proc. NeurIPS": "NeurIPS"
+  "International Conference on Machine Learning": "ICML"
+  "Proceedings of the National Academy of Sciences": "PNAS"
+  "IEEE Transactions on Mobile Computing": "IEEE TMC"
+  "IEEE Internet of Things Journal": "IEEE IoT Journal"
+
+families:
+  strip_year: true
+  strip_decisions:
+    - "(submission)"
+    - "(withdrawn)"
+    - "(desk rejected)"

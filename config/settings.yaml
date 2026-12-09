@@ -1,0 +1,66 @@
+# Global settings for paper-crawler (see plan/12 §4.1)
+
+run:
+  date_source: utc
+  lookback_days: 7
+  fixed_date: null
+
+crawl:
+  max_results_per_topic: 100
+
+http:
+  user_agent: "paper-crawler/0.1 (+https://github.com/ajeetkbhardwaj/paper-crawler)"
+  mailto: "you@example.com"
+  timeout_s: 30
+  max_retries: 3
+
+cache:
+  dir: data/cache
+  backend: local
+  max_gb: 5
+  ttl:
+    openalex: 1d
+    crossref: 7d
+    arxiv: 7d
+    s2: 12h
+    dblp: 7d
+    openreview: 1h
+    github: 12h
+    proceedings: 3650d
+
+quotas:
+  openalex: 2000
+  crossref: 1000
+  arxiv: 300
+  s2: 5000
+  dblp: 200
+  openreview: 2000
+  github: 1000
+
+publish:
+  repo: ajeetkbhardwaj/papers
+  repo_path: ../papers
+  branch: main
+  data_path: public/data
+  strategy: pr
+  auto_merge: true
+  commit_author:
+    name: paper-crawler
+    email: bot@users.noreply.github.com
+  pr_labels: [automated, data]
+  guards:
+    max_delta_pct: 15
+    min_count_ratio: 0.85
+    max_quarantine_ratio: 0.02
+    max_new_per_day: 5000
+  readmes: []
+
+classifier:
+  model: models/latest
+  accept_threshold: 0.60
+  reject_threshold: 0.40
+  max_topics_per_paper: 2
+
+emit:
+  include_enriched: false
+  emit_readme: false

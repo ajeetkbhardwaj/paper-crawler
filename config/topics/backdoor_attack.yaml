@@ -1,0 +1,42 @@
+key: backdoor_attack
+title: Backdoor Learning
+about: "Backdoor (trojan) attacks on machine-learning models and defenses against them, including federated and LLM settings."
+repo: mtuann/backdoor-ai-resources
+color: "#E11D48"
+taxonomy_version: "2026-11"
+
+discovery:
+  openalex:
+    topics: []
+    search:
+      - "backdoor attack"
+      - "trojan attack neural network"
+      - "backdoor defense"
+      - "poisoning attack trigger"
+      - "clean-label backdoor"
+      - "backdoor federated learning"
+      - "backdoor LLM"
+  arxiv:
+    categories: [cs.CR, cs.LG]
+    queries:
+      - 'abs:"backdoor attack"'
+      - 'abs:"trojan"'
+
+keywords:
+  include:
+    - "backdoor"
+    - "trojan"
+    - "poisoning attack"
+    - "trigger pattern"
+    - "backdoor defense"
+    - "clean-label attack"
+    - "supply-chain attack"
+  exclude:
+    - "network intrusion"
+
+venue_priors:
+  strong: ["IEEE S&P", "USENIX Security", CCS, NDSS]
+  medium: [NeurIPS, ICLR, ICML, CVPR, ACL]
+
+classifier:
+  accept_threshold: 0.60

@@ -1,0 +1,41 @@
+key: unlearning
+title: Machine Unlearning
+about: "Removing the influence of specific data from trained models: exact and approximate unlearning, evaluation and LLM unlearning."
+repo: mtuann/machine-unlearning-papers
+color: "#D97706"
+taxonomy_version: "2026-11"
+
+discovery:
+  openalex:
+    topics: []
+    search:
+      - "machine unlearning"
+      - "exact unlearning"
+      - "approximate unlearning"
+      - "right to be forgotten machine learning"
+      - "data deletion model"
+      - "LLM unlearning"
+  arxiv:
+    categories: [cs.LG, cs.CR, cs.CL]
+    queries:
+      - 'abs:"machine unlearning"'
+      - 'abs:"unlearning"'
+
+keywords:
+  include:
+    - "machine unlearning"
+    - "unlearning"
+    - "right to be forgotten"
+    - "data deletion"
+    - "exact unlearning"
+    - "approximate unlearning"
+    - "LLM unlearning"
+  exclude:
+    - "database deletion"
+
+venue_priors:
+  strong: [NeurIPS, ICLR, ICML, TMLR]
+  medium: ["IEEE S&P", "USENIX Security", CCS, ACL]
+
+classifier:
+  accept_threshold: 0.60

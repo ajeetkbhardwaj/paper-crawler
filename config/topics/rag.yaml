@@ -1,0 +1,45 @@
+key: rag
+title: RAG
+about: "Retrieval-augmented generation: retrievers and indexes for LLMs, RAG pipelines, GraphRAG, agentic and multimodal RAG, evaluation, robustness and security."
+repo: mtuann/rag-papers
+color: "#2563EB"
+taxonomy_version: "2026-11"
+
+discovery:
+  openalex:
+    topics: []
+    search:
+      - "retrieval augmented generation"
+      - "GraphRAG"
+      - "agentic RAG"
+      - "multimodal RAG"
+      - "self-RAG"
+      - "corrective RAG"
+      - "RAG evaluation"
+  arxiv:
+    categories: [cs.CL, cs.IR, cs.LG]
+    queries:
+      - 'abs:"retrieval-augmented generation"'
+      - 'abs:"GraphRAG"'
+
+keywords:
+  include:
+    - "retrieval-augmented"
+    - "RAG"
+    - "GraphRAG"
+    - "retriever"
+    - "vector index"
+    - "dense retrieval"
+    - "agentic RAG"
+    - "multimodal RAG"
+    - "self-RAG"
+    - "corrective RAG"
+  exclude:
+    - "recommender system"
+
+venue_priors:
+  strong: [ACL, EMNLP, NAACL, SIGIR, CIKM]
+  medium: [NeurIPS, ICLR, ICML, KDD, WWW]
+
+classifier:
+  accept_threshold: 0.60
