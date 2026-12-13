@@ -30,7 +30,7 @@ jobs:
             echo "ERROR: PAPERS_TOKEN is empty or not set!"
             exit 1
           else
-            echo "PAPERS_TOKEN is set (length: ${{ secrets.PAPERS_TOKEN | length }})"
+            echo "PAPERS_TOKEN is set"
           fi
 
       - name: Checkout consumer dataset
