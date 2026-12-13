@@ -24,6 +24,15 @@ jobs:
       - name: Install package
         run: pip install -e ".[dev]"
 
+      - name: Debug token
+        run: |
+          if [ -z "${{ secrets.CONSUMER_TOKEN }}" ]; then
+            echo "ERROR: CONSUMER_TOKEN is empty or not set!"
+            exit 1
+          else
+            echo "CONSUMER_TOKEN is set (length: ${{ secrets.CONSUMER_TOKEN | length }})"
+          fi
+
       - name: Checkout consumer dataset
         uses: actions/checkout@v4
         with:
