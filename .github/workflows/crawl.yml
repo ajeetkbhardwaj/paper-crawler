@@ -37,9 +37,7 @@ jobs:
             --data-dir data/dataset \
             --seed-from "$GITHUB_WORKSPACE/papers/public/data" \
             --sources openalex \
-            --max-per-topic 100 \
-            --since 2026-11-01 \
-            --until 2026-11-30 | tee crawl-report.json
+            --max-per-topic 100 | tee crawl-report.json
 
       - name: Validate and publish
         run: |
